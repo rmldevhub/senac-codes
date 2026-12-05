@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mercado Livre</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header-navbar">
+    <div class="navbar-container">
+      <div class="navbar-top">
+        <div class="logo">
+          <img src="img/logo.webp" alt="Mercado Livre" />
+        </div>
+        <div class="search">
+          <input type="text" placeholder="Buscar produtos, marcas e muito mais..." />
+          <button type="button">
+            <img src="img/search.png" alt="Buscar" />
+          </button>
+        </div>
+        <img id="teste" src="img/teste.webp" alt="" />
+      </div>
+      <div class="navbar-bottom">
+        <div class="location">
+          <img src="img/point.png" alt="Localização" />
+          <p>
+            <span>Enviar para</span><br />
+            Natal 40028922
+          </p>
+        </div>
+        <nav class="menu">
+          <div class="dropdown">
+            <a href="#" class="dropdown-trigger">
+              Categorias <img src="img/down.png" alt="" />
+            </a>
+            <div class="dropContent">
+              <a href="#">Veículos</a>
+              <a href="#">Supermercado</a>
+              <a href="#">Tecnologia</a>
+              <a href="#">Casas e Móveis</a>
+              <a href="#">Eletrodomésticos</a>
+              <a href="#">Esportes e Fitness</a>
+            </div>
+          </div>
+          <a href="#">Ofertas</a>
+          <a href="#">Cupons</a>
+          <a href="#">Supermercado</a>
+          <a href="#">Moda</a>
+          <a href="#">Mercado Play</a>
+          <a href="#">Vender</a>
+          <a href="#">Contato</a>
+        </nav>
+        <div class="user-actions">
+          <a href="#">Crie sua conta</a>
+          <a href="#">Entre</a>
+          <a href="#">Compras</a>
+          <a href="#">
+            <img src="img/trolley.png" alt="Carrinho" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+          aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+          aria-label="Slide 5"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5"
+          aria-label="Slide 6"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="6"
+          aria-label="Slide 7"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/img1.webp" class="d-block w-100" alt="Banner 1" />
+        </div>
+        <div class="carousel-item">
+          <img src="img/img2.webp" class="d-block w-100" alt="Banner 2" />
+        </div>
+        <div class="carousel-item">
+          <img src="img/img3.webp" class="d-block w-100" alt="Banner 3" />
+        </div>
+        <div class="carousel-item">
+          <img src="img/img4.webp" class="d-block w-100" alt="Banner 4" />
+        </div>
+        <div class="carousel-item">
+          <img src="img/img5.webp" class="d-block w-100" alt="Banner 5" />
+        </div>
+        <div class="carousel-item">
+          <img src="img/img6.webp" class="d-block w-100" alt="Banner 6" />
+        </div>
+        <div class="carousel-item">
+          <img src="img/img7.webp" class="d-block w-100" alt="Banner 7" />
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Próximo</span>
+      </button>
+    </div>
+    <section class="cards container d-flex gap-4 my-5">
+      <div class="card" style="width: 13rem">
+        <h5 class="card-title fw-bold fs-6 ps-3 py-3">Frete grátis</h5>
+        <div class="d-flex justify-content-center align-items-center">
+          <img src="img/new-buyer.svg" class="card-img-top" alt="..." />
+        </div>
+        <div class="card-body">
+          <p class="card-text">Benefício por ser sua primeira compra.</p>
+          <a href="#" class="btn btn-light testekk" style="color: #3483fa">
+            Mostrar produtos
+          </a>
+        </div>
+      </div>
+      <div class="card" style="width: 13rem">
+        <h5 class="card-title fw-bold fs-6 ps-3 py-3">Entre na sua conta</h5>
+        <div class="d-flex justify-content-center align-items-center">
+          <img src="img/registration-da.svg" class="card-img-top align-item-center" alt="..." />
+        </div>
+        <div class="card-body">
+          <p class="card-text">
+            Aproveite ofertas para comprar tudo que quiser.
+          </p>
+          <a href="#" class="btn btn-light testekk" style="color: #3483fa">
+            Entre na sua conta
+          </a>
+        </div>
+      </div>
+      <div class="card" style="width: 13rem">
+        <h5 class="card-title fw-bold fs-6 ps-3 py-3">
+          Insira sua localização
+        </h5>
+        <div class="d-flex justify-content-center align-items-center">
+          <img src="img/location.svg" class="card-img-top align-item-center" alt="..." />
+        </div>
+        <div class="card-body">
+          <p class="card-text">Confira os custos e prazos de entrega.</p>
+          <a href="#" class="btn btn-light testekk" style="color: #3483fa">
+            Informar localização
+          </a>
+        </div>
+      </div>
+      <div class="card" style="width: 13rem">
+        <h5 class="card-title fw-bold fs-6 ps-3 py-3">Meios de pagamento</h5>
+        <div class="d-flex justify-content-center align-items-center">
+          <img src="img/payment-methods.svg" class="card-img-top align-item-center" alt="..." />
+        </div>
+        <div class="card-body">
+          <p class="card-text">
+            Pague suas compras com rapidez e segurança.
+          </p>
+          <a href="#" class="btn btn-light testekk" style="color: #3483fa">
+            Mostrar meios
+          </a>
+        </div>
+      </div>
+      <div class="card" style="width: 13rem">
+        <h5 class="card-title fw-bold fs-6 ps-3 py-3">Menos de R$100</h5>
+        <div class="d-flex justify-content-center align-items-center">
+          <img src="img/mlb-low-price-product.svg" class="card-img-top align-item-center" alt="..." />
+        </div>
+        <div class="card-body">
+          <p class="card-text">Confira produtos com preços baixos.</p>
+          <a href="#" class="btn btn-light testekk" style="color: #3483fa">
+            Mostrar produtos
+          </a>
+        </div>
+      </div>
+      <div class="card" style="width: 13rem">
+        <h5 class="card-title fw-bold fs-6 ps-3 py-3">Mais vendidos</h5>
+        <div class="d-flex justify-content-center align-items-center">
+          <img src="img/top-sale.svg" class="card-img-top align-item-center" alt="..." />
+        </div>
+        <div class="card-body">
+          <p class="card-text">Explore os produtos que são tendências</p>
+          <a href="#" class="btn btn-light testekk" style="color: #3483fa">
+            Ir para mais vendidos
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="secaoOfertas container d-flex gap-5 mb-5">
+      <!-- Oferta do Dia -->
+      <div class="ofertaDia">
+        <h2 style="font-size: 1.4rem; font-weight: bold;">Oferta do dia</h2>
+        <div class="card" style="width: 25rem">
+          <img src="img/ofertaDia.webp" class="card-img-top" alt="Televisão" style="width: 100%;"/>
+          <div class="card-body">
+            <h5 class="card-title">
+              Samsung Smart TV 50" Mini LED 4K M75H 26/2027
+            </h5>
+            <p class="card-text">
+            <div class="desconto">
+              <span>40% OFF</span>
+              <del>R$ 3.799</del>
+            </div>
+            <div class="preco">
+              R$ 2.278
+              <sup>+5 mil vendidos</sup><br />
+              <p class="pix">No Pix</p>
+              <p class="parcela">
+                12x R$ 225,78 com Mercado Parcelado
+              </p>
+
+              <span class="freteGratis">
+                Frete grátis
+                <svg xmlns="http://www.w3.org/2000/svg" width="44" height="auto" viewBox="0 0 41 13" fill="none">
+                  <path
+                    d="M2.628 0h5.255L5.255 4.643h4.38L2.628 13l1.751-5.571H0L2.628 0zm11.589 9.533h-1.959l1.674-7.515H19.5l-.376 1.69h-3.61l-.25 1.172h3.519l-.376 1.69h-3.53l-.66 2.963zm9.468.136c-2.334 0-3.484-1.105-3.484-2.682 0-.124.034-.383.057-.496l1.002-4.473h1.992l-.99 4.428c-.012.057-.034.18-.034.316.011.62.49 1.217 1.457 1.217 1.048 0 1.583-.654 1.776-1.533l.991-4.428h1.981l-.99 4.462c-.41 1.825-1.412 3.189-3.758 3.189zm10.118-.136h-5.01l1.673-7.515h1.959l-1.287 5.825h3.04l-.375 1.69zm6.678 0h-5.01l1.674-7.515h1.959l-1.287 5.825h3.04l-.376 1.69z"
+                    fill="#00a650" />
+                </svg>
+                <span class="kkjj">por ser sua primeira compra</span>
+              </span>
+
+            </div>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="oferta">
+        <div>
+          <h3 style="font-size: 1.3rem; font-weight: bold;">Ofertas <span style="color: #3483fa; font-size: .9rem; margin-left: 5px; cursor: pointer;">Mostrar todas as ofertas</span></h3>
+        </div>
+        <div class="oferta  d-flex gap-4 align-items-center">
+          <!-- Primeira oferta -->
+          <div class="card" style="width: 15rem">
+            <img src="img/ofertas1.webp" class="card-img-top" alt="Televisão" style="width: 100%;"/>
+            <div class="card-body">
+              <h5 class="card-title fs-6 pb-0">
+                Kit Facial Kokeshi Completo 3 Passos Olhos de Gueixa, Pele de Porcelana e Gota de Colágeno
+              </h5>
+              <p class="card-text">
+              <div class="desconto">
+                <span>51% OFF</span>
+                <del>R$ 80,90</del>
+              </div>
+              <div class="preco">
+                R$ 39,51
+                <sup>+10 mil vendidos</sup><br />
+                <p class="pix">No Pix</p>
+                <p class="testando">Chegará grátis amanhã</p>
+                <span class="freteGratis">
+                  Frete grátis
+                  <svg xmlns="http://www.w3.org/2000/svg" width="44" height="auto" viewBox="0 0 41 13" fill="none">
+                    <path
+                      d="M2.628 0h5.255L5.255 4.643h4.38L2.628 13l1.751-5.571H0L2.628 0zm11.589 9.533h-1.959l1.674-7.515H19.5l-.376 1.69h-3.61l-.25 1.172h3.519l-.376 1.69h-3.53l-.66 2.963zm9.468.136c-2.334 0-3.484-1.105-3.484-2.682 0-.124.034-.383.057-.496l1.002-4.473h1.992l-.99 4.428c-.012.057-.034.18-.034.316.011.62.49 1.217 1.457 1.217 1.048 0 1.583-.654 1.776-1.533l.991-4.428h1.981l-.99 4.462c-.41 1.825-1.412 3.189-3.758 3.189zm10.118-.136h-5.01l1.673-7.515h1.959l-1.287 5.825h3.04l-.375 1.69zm6.678 0h-5.01l1.674-7.515h1.959l-1.287 5.825h3.04l-.376 1.69z"
+                      fill="#00a650" />
+                  </svg>
+                  <p class="kkjj lh-0">por ser sua primeira compra</p>
+                </span>
+              </div>
+              </p>
+            </div>
+          </div>
+          <!-- Segunda oferta -->
+          <div class="card" style="width: 15rem">
+            <img src="img/ofertas2.webp" class="card-img-top" alt="Televisão" style="width: 100%;"/>
+            <div class="card-body">
+              <h5 class="card-title fs-6 pb-0">
+                Carrinho C/bebê Conforto Reversível Elysian Maxi Baby - Preto
+              </h5>
+              <p class="card-text">
+              <div class="desconto">
+                <span>55% OFF</span>
+                <del>R$ 1.999</del>
+              </div>
+              <div class="preco">
+                R$ 899,10
+                <sup>+1000 vendidos</sup><br />
+                <p class="pix">No Pix</p>
+                <p class="parcela">
+                ou R$ 935,90 em <span>10x R$ 93,59 sem juros</span>
+              </p>
+                <span class="freteGratis">
+                  Frete grátis
+                  <svg xmlns="http://www.w3.org/2000/svg" width="44" height="auto" viewBox="0 0 41 13" fill="none">
+                    <path
+                      d="M2.628 0h5.255L5.255 4.643h4.38L2.628 13l1.751-5.571H0L2.628 0zm11.589 9.533h-1.959l1.674-7.515H19.5l-.376 1.69h-3.61l-.25 1.172h3.519l-.376 1.69h-3.53l-.66 2.963zm9.468.136c-2.334 0-3.484-1.105-3.484-2.682 0-.124.034-.383.057-.496l1.002-4.473h1.992l-.99 4.428c-.012.057-.034.18-.034.316.011.62.49 1.217 1.457 1.217 1.048 0 1.583-.654 1.776-1.533l.991-4.428h1.981l-.99 4.462c-.41 1.825-1.412 3.189-3.758 3.189zm10.118-.136h-5.01l1.673-7.515h1.959l-1.287 5.825h3.04l-.375 1.69zm6.678 0h-5.01l1.674-7.515h1.959l-1.287 5.825h3.04l-.376 1.69z"
+                      fill="#00a650" />
+                  </svg>
+                  <p class="kkjj lh-0">por ser sua primeira compra</p>
+                </span>
+              </div>
+              </p>
+            </div>
+          </div>
+          <!-- Segunda oferta -->
+          <div class="card" style="width: 15rem">
+            <img src="img/ofertas3.webp" class="card-img-top" alt="Televisão" style="width: 100%;"/>
+            <div class="card-body">
+              <h5 class="card-title fs-6 pb-0">
+               Roçadeira Aparador Grama A Bateria Recarregável 460w Profissional Com Acessórios Tcg12b The Black Tools
+              </h5>
+              <div class="card-text">
+              <div class="desconto">
+                <span>43% OFF</span>
+                <del>R$ 260</del>
+              </div>
+              <div class="preco">
+                R$ 148
+                <sup>+10mil vendidos</sup><br />
+                <p class="pix">No Pix</p>
+                <p class="parcela">
+                ou R$ 180,90 em <span>10x R$ 18,09 sem juros</span>
+              </p>
+                <span class="freteGratis">
+                  Frete grátis
+                  <svg xmlns="http://www.w3.org/2000/svg" width="44" height="auto" viewBox="0 0 41 13" fill="none">
+                    <path
+                      d="M2.628 0h5.255L5.255 4.643h4.38L2.628 13l1.751-5.571H0L2.628 0zm11.589 9.533h-1.959l1.674-7.515H19.5l-.376 1.69h-3.61l-.25 1.172h3.519l-.376 1.69h-3.53l-.66 2.963zm9.468.136c-2.334 0-3.484-1.105-3.484-2.682 0-.124.034-.383.057-.496l1.002-4.473h1.992l-.99 4.428c-.012.057-.034.18-.034.316.011.62.49 1.217 1.457 1.217 1.048 0 1.583-.654 1.776-1.533l.991-4.428h1.981l-.99 4.462c-.41 1.825-1.412 3.189-3.758 3.189zm10.118-.136h-5.01l1.673-7.515h1.959l-1.287 5.825h3.04l-.375 1.69zm6.678 0h-5.01l1.674-7.515h1.959l-1.287 5.825h3.04l-.376 1.69z"
+                      fill="#00a650" />
+                  </svg>
+                  <p class="kkjj lh-0">por ser sua primeira compra</p>
+                </span>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

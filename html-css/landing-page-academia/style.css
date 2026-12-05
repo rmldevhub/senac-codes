@@ -1,0 +1,652 @@
+:root {
+    --grafite: #15191e;
+    --azulpetroleo: #1b2229;
+    --laranjaenergia: #ff6936;
+    --laranjaHover: #af380d;
+    --brancogelo: #f5f5f5;
+    --cinza: #aab2bd;
+    --card: #262b34;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Work Sans', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 105px;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: var(--azulpetroleo);
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--brancogelo);
+    outline-offset: 4px;
+}
+
+nav {
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    width: 90%;
+    max-width: 1400px;
+    min-height: 75px;
+    padding: 12px 25px;
+    transform: translateX(-50%);
+    background-color: var(--azulpetroleo);
+    border: 1px solid #343b46;
+    border-radius: 100px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 8px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.logo p {
+    margin: 0;
+    color: var(--brancogelo);
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.links a,
+.login a {
+    color: var(--brancogelo);
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.links a:hover {
+    color: var(--laranjaenergia);
+}
+
+.login a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--laranjaenergia);
+    border-radius: 100px;
+}
+
+.login a:hover {
+    color: white;
+    background-color: var(--laranjaHover);
+}
+
+.navHero {
+    position: relative;
+    width: 100%;
+    min-height: 650px;
+    height: 100vh;
+    padding-top: 100px;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.85)),
+        url('img/banner.jpg') center / cover no-repeat;
+}
+
+.conteudoHero {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 85%;
+    max-width: 1100px;
+    text-align: center;
+    transform: translate(-50%, -50%);
+}
+
+.subtitulo {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: var(--laranjaenergia);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.conteudoHero h1 {
+    color: var(--brancogelo);
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.conteudoHero h1 span {
+    display: block;
+    color: var(--laranjaenergia);
+}
+
+.descricao {
+    margin-top: 25px;
+    color: var(--brancogelo);
+    font-size: 1.3rem;
+    line-height: 1.7;
+}
+
+.descricaoSecundaria {
+    margin-top: 15px;
+    color: var(--cinza);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.botoesHero {
+    margin-top: 40px;
+}
+
+.botaoHero,
+.botaoContato {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 15px 30px;
+    border: 2px solid transparent;
+    border-radius: 100px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.botaoHero {
+    color: white;
+    background-color: var(--laranjaenergia);
+    border-color: var(--laranjaenergia);
+}
+
+.botaoHero:hover {
+    background-color: var(--laranjaHover);
+    border-color: var(--laranjaHover);
+    transform: translateY(-3px);
+}
+
+.botaoContato {
+    color: var(--brancogelo);
+    background-color: transparent;
+    border-color: var(--brancogelo);
+}
+
+.botaoContato:hover {
+    color: var(--azulpetroleo);
+    background-color: var(--brancogelo);
+    transform: translateY(-3px);
+}
+
+.indicador {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.indicador span {
+    color: var(--cinza);
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+}
+
+.catalogo {
+    width: 100%;
+    min-height: 466px;
+    padding: 18px 20px 26px;
+    background-color: var(--grafite);
+    text-align: center;
+}
+
+.catalogo>h2 {
+    margin: 0 0 14px;
+    color: var(--brancogelo);
+    font-size: 3rem;
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.subtituloCatalogo {
+    margin: 0 0 55px;
+    color: var(--cinza);
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    line-height: 1.4;
+}
+
+.planosContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.planoCard {
+    position: relative;
+    flex: 0 1 250px;
+    width: 250px;
+    height: 230px;
+    padding: 10px 8px;
+    color: white;
+    background-color: var(--card);
+    border: 2px solid transparent;
+    border-radius: 13px;
+    text-align: left;
+}
+
+.planoCard .content {
+    height: 100%;
+}
+
+.planoCard .nomePlano {
+    margin: 2px 0 14px;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.planoCard .preco {
+    margin: 0 0 10px;
+    color: var(--laranjaenergia);
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.planoCard .periodo {
+    margin-left: 3px;
+    color: #c5c7cc;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.planoCard .description {
+    margin: 0;
+    color: white;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.planoCard .botao {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    left: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 8px 10px;
+    color: white;
+    background-color: var(--laranjaenergia);
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.planoCard .botao:hover {
+    background-color: var(--laranjaHover);
+    transform: translateY(-2px);
+}
+
+.planoCard.destaque {
+    flex-basis: 250px;
+    height: 230px;
+    padding: 30px 10px 10px;
+    background-color: #303640;
+    border: 3px solid var(--laranjaenergia);
+    border-radius: 15px;
+}
+
+.faixaPopular {
+    position: absolute;
+    top: -10px;
+    left: -3px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% + 6px);
+    padding: 3px;
+    color: white;
+    background-color: var(--laranjaenergia);
+    border-radius: 100px 100px 12px 12px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.planoCard.destaque .nomePlano {
+    margin-top: 0;
+}
+
+.beneficios {
+    width: 100%;
+    min-height: 600px;
+    padding: 80px 20px;
+    background-color: var(--azulpetroleo);
+    text-align: center;
+}
+
+.beneficios>h2 {
+    margin: 0 0 15px;
+    color: var(--brancogelo);
+    font-size: 3rem;
+}
+
+.subtituloBeneficios {
+    margin: 0 0 55px;
+    color: var(--cinza);
+    font-size: 1rem;
+    letter-spacing: 2px;
+}
+
+.beneficiosContainer {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1060px;
+    margin: 0 auto;
+}
+
+.beneficioCard {
+    min-height: 320px;
+    padding: 30px 20px;
+    background-color: var(--card);
+    border: 1px solid #343b46;
+    border-radius: 15px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.beneficioCard:hover {
+    border-color: var(--laranjaenergia);
+    transform: translateY(-8px);
+}
+
+.iconeBeneficio {
+    margin-bottom: 20px;
+    font-size: 2.8rem;
+}
+
+.beneficioCard h3 {
+    margin: 0 0 15px;
+    color: var(--laranjaenergia);
+    font-size: 1.2rem;
+}
+
+.beneficioCard p {
+    margin: 0;
+    color: var(--cinza);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.contato {
+    width: 100%;
+    min-height: 300px;
+    padding: 70px 20px;
+    background-color: var(--grafite);
+    text-align: center;
+}
+
+.contato h2 {
+    margin: 0 0 20px;
+    color: var(--brancogelo);
+    font-size: 2.5rem;
+}
+
+.contato p {
+    margin: 0 0 30px;
+    color: var(--cinza);
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.botaoContatoFinal {
+    display: inline-block;
+    padding: 15px 30px;
+    color: white;
+    background-color: var(--laranjaenergia);
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.botaoContatoFinal:hover {
+    background-color: var(--laranjaHover);
+    transform: translateY(-3px);
+}
+
+.whatsapp {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 1100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.whatsapp img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.whatsapp:hover {
+    background-color: #1ebe5d;
+    transform: scale(1.1);
+}
+
+@media (max-width: 1050px) {
+    .beneficiosContainer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 700px;
+    }
+}
+
+@media (max-width: 860px) {
+    .planosContainer {
+        flex-direction: column;
+        gap: 72px;
+    }
+
+    .planoCard,
+    .planoCard.destaque {
+        flex: none;
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .catalogo {
+        padding-top: 55px;
+        padding-bottom: 70px;
+    }
+
+    .subtituloCatalogo {
+        margin-bottom: 55px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        top: 10px;
+        width: calc(100% - 24px);
+        padding: 12px 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        border-radius: 25px;
+    }
+
+    .logo {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .logo p {
+        font-size: 1.1rem;
+    }
+
+    .links {
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 12px 16px;
+    }
+
+    .links a {
+        font-size: 0.85rem;
+    }
+
+    .login {
+        display: none;
+    }
+
+    .navHero {
+        height: auto;
+        min-height: 750px;
+        padding: 175px 20px 105px;
+    }
+
+    .conteudoHero {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        transform: none;
+    }
+
+    .subtitulo {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+        line-height: 1.6;
+    }
+
+    .conteudoHero h1 {
+        font-size: 2.2rem;
+    }
+
+    .descricao {
+        font-size: 1rem;
+    }
+
+    .descricaoSecundaria {
+        font-size: 0.9rem;
+    }
+
+    .botoesHero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .botaoHero,
+    .botaoContato {
+        width: 90%;
+        max-width: 300px;
+        margin: 0;
+    }
+
+    .indicador span {
+        font-size: 0.65rem;
+        letter-spacing: 2px;
+    }
+
+    .catalogo>h2,
+    .beneficios>h2 {
+        font-size: 2.3rem;
+    }
+
+    .subtituloCatalogo,
+    .subtituloBeneficios {
+        font-size: 0.8rem;
+        line-height: 1.6;
+    }
+
+    .beneficios {
+        padding: 65px 20px;
+    }
+
+    .beneficiosContainer {
+        grid-template-columns: 1fr;
+        max-width: 340px;
+    }
+
+    .beneficioCard {
+        min-height: 250px;
+    }
+
+    .contato h2 {
+        font-size: 2rem;
+    }
+
+    .contato p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .links {
+        gap: 10px;
+    }
+
+    .links a {
+        font-size: 0.78rem;
+    }
+
+    .conteudoHero h1 {
+        font-size: 1.9rem;
+    }
+
+    .planoCard .preco {
+        font-size: 22px;
+    }
+
+    .planoCard .periodo {
+        font-size: 12px;
+    }
+}

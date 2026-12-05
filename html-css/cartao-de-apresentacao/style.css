@@ -1,0 +1,24 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+#cartao {
+    background-color: rgb(46, 123, 134);
+    border: black 2px solid;
+    width: 70%;
+    text-align: center;
+    padding: 10px;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: rgb(0, 0, 0) 2px solid;
+}
+
+h1, h2, p {
+    color: white;
+    margin: 10px;
+}

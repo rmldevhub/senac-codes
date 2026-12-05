@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    max-width: 1000px;
+    padding: 16px;
+}
+
+.card {
+    background-color: #f1f1f1;
+    border: 1px solid red;
+    min-width: 0;
+    min-height: 350px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    max-width: 180px;
+    height: 135px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.card h2 {
+    font-size: 20px;
+}
+
+.card .descricao {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: lighter;
+    text-align: left;
+    width: 100%;
+}
+
+.card .final {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    width: 100%;
+    text-align: center;
+    padding-top: 12px;
+}
+
+.card .final p {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.card .final a {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    font-weight: 600;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.1s ease;
+}
+
+.card .final a:hover {
+  background-color: rgb(162, 0, 0);
+}
+
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .card h2 {
+        font-size: 20px;
+    }
+}

@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f2f0eb;
+  font-family: "Montserrat", sans-serif;
+}
+
+.menu {
+  background-color: #171717;
+  padding: 20px;
+}
+
+.logo {
+  color: #d4af37;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.links {
+  float: right;
+}
+
+.links a {
+  display: inline-block;
+  font-family: "Montserrat", sans-serif;
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  padding: 5px;
+}
+
+.links a:hover {
+  color: #d4af37;
+  transform: translateY(-1px);
+}
+
+.container {
+  text-align: center;
+}
+
+.card {
+  display: inline-block;
+  margin: 40px;
+  background-color: #292929;
+  border: 2px solid #d4af37;
+  height: 450px;
+  width: 300px;
+  border-radius: 15px;
+  vertical-align: top;
+  position: relative;
+}
+
+.image img {
+  object-fit: cover;
+  object-position: center;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  width: 100%;
+  height: 240px;
+  border-bottom: 1px solid #d4af37;
+}
+
+.card .content {
+  position: relative;
+  height: 200px;
+  padding-top: 5px;
+}
+
+.card h2 {
+  font-size: 24px;
+  font-weight: 700;
+  font-family: "Bebas Neue", sans-serif;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.card .description {
+  margin: 0px 10px;
+  text-align: justify;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: "Montserrat", sans-serif;
+}
+
+.card .price {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  font-size: 22px;
+  font-weight: 700;
+  color: #d4af37;
+  overflow: hidden;
+}
+
+hr {
+  position: relative;
+  top: 30px;
+  left: 50px;
+  width: 200px;
+  border: 0.5px solid rgba(255, 255, 255, 0.242);
+}
+
+.card .etiqueta {
+  background-color: red;
+  width: 180px;
+  position: absolute;
+  z-index: 1;
+  padding: 7px;
+  white-space: nowrap;
+}
+
+.etiqueta img {
+  width: 20px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.etiqueta p {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.card .venda {
+  background-color: #d4af37;
+  border-top-left-radius: 10px;
+  border-bottom-right-radius: 13px;
+}
+
+.card .promo {
+  position: absolute;
+  right: 0;
+  border-top-right-radius: 13px;
+  border-bottom-left-radius: 13px;
+}
+
+.promo p {
+  color: white;
+}
