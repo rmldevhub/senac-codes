@@ -1,11 +1,5 @@
-# ==========================================
-# SenacCodes - Full Stack
-# Arquivos locais, temporários e gerados
-# ==========================================
 
-# ------------------------------
 # Sistema operacional
-# ------------------------------
 .DS_Store
 .AppleDouble
 .LSOverride
@@ -19,43 +13,42 @@ $RECYCLE.BIN/
 .fuse_hidden*
 .nfs*
 
-# ------------------------------
 # Editores e IDEs
-# ------------------------------
-# Visual Studio Code (preferências locais)
-.vscode/
-
-# JetBrains IDEs
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
 .idea/
 *.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
 .history/
 
-# Arquivos temporários de editores
+# Arquivos temporários
 *.swp
 *.swo
+*.sw?
 *~
 *.bak
 *.tmp
+*.orig
+*.rej
+*.stackdump
 
-# ------------------------------
-# Segredos e configurações locais
-# ------------------------------
+# Variáveis de ambiente e credenciais
 .env
 .env.*
 !.env.example
 !.env.sample
 !.env.template
 !.env.*.example
-
-# Chaves e certificados privados
 *.pem
 *.key
 *.p12
 *.pfx
 
-# ------------------------------
-# Logs e arquivos de diagnóstico
-# ------------------------------
+# Logs
 *.log
 logs/
 npm-debug.log*
@@ -64,9 +57,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# ------------------------------
-# Node.js / JavaScript / TypeScript
-# ------------------------------
+# Node.js
 node_modules/
 bower_components/
 jspm_packages/
@@ -74,12 +65,13 @@ jspm_packages/
 .pnpm-store/
 .yarn/cache/
 
-# Saídas de build e compilação
-/dist/
-/build/
-/out/
+# Build e compilação
+dist/
+build/
+out/
+target/
 
-# Cache de ferramentas e bundlers
+# Cache e ferramentas
 .cache/
 .parcel-cache/
 .vite/
@@ -91,11 +83,7 @@ jspm_packages/
 .rts2_cache_es/
 .tsbuildinfo
 
-# Testes e cobertura
-coverage/
-.nyc_output/
-
-# Frameworks e ferramentas web
+# Frameworks e aplicações web
 .angular/
 .next/
 .nuxt/
@@ -104,16 +92,18 @@ coverage/
 .astro/
 .storybook-out/
 storybook-static/
+.vuepress/dist/
 
-# Deploy local
+# Deploy
 .vercel/
 .netlify/
 .serverless/
 
+# Testes e cobertura
+coverage/
+.nyc_output/
 
-# ------------------------------
-# Python (caso seja usado no backend)
-# ------------------------------
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -131,35 +121,25 @@ venv/
 env/
 ENV/
 
-# ------------------------------
-# Java / JVM (caso seja usado no backend)
-# ------------------------------
+# Java e JVM
 *.class
 *.jar
 *.war
 *.ear
-/target/
 .gradle/
-build/
 
-# ------------------------------
-# PHP / Composer (caso seja usado no backend)
-# ------------------------------
-/vendor/
+# PHP e Composer
+vendor/
 .phpunit.cache/
 .phpunit.result.cache
 
-# ------------------------------
-# Bancos de dados locais e dumps temporários
-# ------------------------------
+# Bancos de dados locais
+*.sqlite
+*.sqlite3
 *.sqlite-journal
 *.db-journal
 *.sql.tmp
 
-# ------------------------------
-# Arquivos temporários e dumps
-# ------------------------------
-*.orig
-*.rej
+# Dumps e arquivos de diagnóstico
 *.dump
-*.stackdump
+
